@@ -1,0 +1,12 @@
+torch
+transformers
+segment-anything
+Pillow
+gradio
+llava
+langchain
+chromadb
+faiss-cpu
+pydantic
+sentence-transformers
+torchvision
